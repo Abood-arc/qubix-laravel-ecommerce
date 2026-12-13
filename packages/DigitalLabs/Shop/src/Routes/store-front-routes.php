@@ -5,12 +5,18 @@ use Illuminate\Support\Facades\Storage;
 use DigitalLabs\Shop\Http\Controllers\BookingProductController;
 use DigitalLabs\Shop\Http\Controllers\CardPreviewController;
 use DigitalLabs\Shop\Http\Controllers\CompareController;
+use DigitalLabs\Shop\Http\Controllers\FaviconController;
 use DigitalLabs\Shop\Http\Controllers\HomeController;
 use DigitalLabs\Shop\Http\Controllers\PageController;
 use DigitalLabs\Shop\Http\Controllers\ProductController;
 use DigitalLabs\Shop\Http\Controllers\ProductsCategoriesProxyController;
 use DigitalLabs\Shop\Http\Controllers\SearchController;
 use DigitalLabs\Shop\Http\Controllers\SubscriptionController;
+
+/**
+ * The channel favicon at /favicon.ico, which browsers and search engines ask for on their own.
+ */
+Route::get('favicon.ico', FaviconController::class)->name('shop.favicon');
 
 /**
  * Sitemap files. The Sitemap package writes generated files to the "public" disk
