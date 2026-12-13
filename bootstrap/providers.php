@@ -39,6 +39,7 @@ return [
     ...(class_exists(DigitalLabs\Shiprocket\Providers\ShiprocketServiceProvider::class)
         ? [DigitalLabs\Shiprocket\Providers\ShiprocketServiceProvider::class]
         : []),
+    DigitalLabs\Tracking\Providers\TrackingServiceProvider::class,
     DigitalLabs\Rule\Providers\RuleServiceProvider::class,
     DigitalLabs\Sales\Providers\SalesServiceProvider::class,
     DigitalLabs\Shipping\Providers\ShippingServiceProvider::class,

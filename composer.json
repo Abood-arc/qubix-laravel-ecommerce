@@ -90,6 +90,7 @@
             "DigitalLabs\\Product\\": "packages/DigitalLabs/Product/src",
             "DigitalLabs\\Razorpay\\": "packages/DigitalLabs/Razorpay/src",
             "DigitalLabs\\Shiprocket\\": "packages/DigitalLabs/Shiprocket/src",
+            "DigitalLabs\\Tracking\\": "packages/DigitalLabs/Tracking/src",
             "DigitalLabs\\Rule\\": "packages/DigitalLabs/Rule/src",
             "DigitalLabs\\Sales\\": "packages/DigitalLabs/Sales/src",
             "DigitalLabs\\Shipping\\": "packages/DigitalLabs/Shipping/src",
